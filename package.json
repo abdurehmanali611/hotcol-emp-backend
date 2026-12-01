@@ -1,7 +1,7 @@
 {
   "name": "hotcol-emp-backend",
   "version": "1.0.0",
-  "description": "Apollo GraphQL backend for the HotCol Employee ESS app.",
+  "description": "Apollo GraphQL backend for the HostPilot Employee ESS app.",
   "main": "index.js",
   "type": "module",
   "engines": {

@@ -10,7 +10,7 @@ import { prisma } from "./lib/prisma.js";
 function assertPrismaHrModels() {
   if (!prisma.hr_employee?.findMany || !prisma.tenant_account?.findUnique) {
     throw new Error(
-      "[HotCol Emp API] Prisma client is out of date — expected HR models are missing. Run `npm run prisma:generate` in BackEnd.",
+      "[HostPilot Emp API] Prisma client is out of date — expected HR models are missing. Run `npm run prisma:generate` in BackEnd.",
     );
   }
 }
@@ -56,7 +56,7 @@ server.applyMiddleware({
 app.get("/health", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol Employee GraphQL API",
+    service: "HostPilot Employee GraphQL API",
     timestamp: new Date().toISOString(),
   });
 });
@@ -64,7 +64,7 @@ app.get("/health", (_req, res) => {
 app.get("/", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol Employee GraphQL API",
+    service: "HostPilot Employee GraphQL API",
     graphql: "/graphql",
     health: "/health",
   });

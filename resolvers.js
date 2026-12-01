@@ -15,7 +15,7 @@ export const resolvers = {
   DateTime: DateTimeResolver,
   JSON: GraphQLJSON,
   Query: {
-    _health: () => "HotCol Employee GraphQL API is running",
+    _health: () => "HostPilot Employee GraphQL API is running",
     ...employeeResolvers.Query,
     ...empChatResolvers.Query,
   },
